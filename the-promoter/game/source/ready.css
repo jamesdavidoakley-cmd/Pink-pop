@@ -1,0 +1,7 @@
+.rs-hud-row{align-items:start}.rs-hud-row .rs-bar{margin-top:.32rem;position:relative}.rs-hud-v{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}.rs-hud-v em.up{color:var(--accent)}
+.rs-bar .rs-gain{position:absolute;top:0;bottom:0;background:var(--accent);opacity:.45;border-radius:0 .3rem .3rem 0}
+.rd-why{margin:.6rem 0;padding:.65rem .8rem;border:1px solid var(--border);border-left:3px solid var(--warning);border-radius:.45rem}.rd-why.no{border-left-color:var(--danger)}.rd-why ul{margin:.35rem 0 0;padding-left:1.1rem}.rd-why li{margin:.15rem 0;font-size:.88rem}
+.rd-note{margin:.7rem 0;padding:.7rem .85rem;border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:.45rem}.rd-note.warn{border-left-color:var(--warning)}.rd-note.bad{border-left-color:var(--danger)}
+.rd-row{margin:.45rem 0}.rd-row strong em{font-style:normal;margin-left:.5rem;padding:.05rem .45rem;border-radius:.6rem;font-size:.72rem;border:1px solid currentColor;color:var(--accent)}.rd-row[data-band=price] strong em{color:var(--warning)}.rd-row[data-band=notyet] strong em,.rd-row[data-band=never] strong em{color:var(--danger)}.rd-row p{margin:.15rem 0}
+.qf-fixed{margin:.2rem 0 .5rem}
+.fp-opponents .radio-card input{grid-row:1/4;align-self:start}
